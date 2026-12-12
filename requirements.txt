@@ -1,6 +1,6 @@
 En cada update del oraculo:
-1) git clone URL o git pull si ya se tiene el repositorio
-2) cd ~/rutaacarpeta/RGB/tiquetera
+1) cd ~/rutaacarpeta/RGB/tiquetera
+2) git pull
 3) chmod +x ternaAdjetivosRGB.py
 4) ./ternaAdjetivosRGB.py
 
