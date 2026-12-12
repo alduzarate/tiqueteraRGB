@@ -1,3 +1,11 @@
+En cada update del oraculo:
+1) git clone URL o git pull si ya se tiene el repositorio
+2) cd ~/rutaacarpeta/RGB/tiquetera
+3) chmod +x ternaAdjetivosRGB.py
+4) ./ternaAdjetivosRGB.py
+
+---------------------------------------------------------
+
 En la raspi habria que instalar:
 sudo apt update
 sudo apt install python3-pil python3-gpiozero cups
